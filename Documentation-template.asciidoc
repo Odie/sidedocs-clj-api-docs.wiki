@@ -1,3 +1,4 @@
+```
 :source-lang: clojure
 Short 1 line description of what a var/function is/does.
 As much as possible, the line should be free of jargon.
@@ -31,3 +32,4 @@ We might want to add some additional preprocessing to automatically create links
 Further Reading
 ---------------
 Links to other official & unofficial documentation
+```
