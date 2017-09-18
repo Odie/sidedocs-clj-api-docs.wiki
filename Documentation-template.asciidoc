@@ -4,32 +4,25 @@ Short 1 line description of what a var/function is/does.
 As much as possible, the line should be free of jargon.
 The idea is to help the user intuitively understand what the function does.
 
-Parameters
-----------
+== Parameters
 list of parameters and their expected types
 
-Return value
-------------
+== Return value
 list of return values and their expected types
 
-Examples
---------
+== Examples
 Short, idiomatic clojure example that shows the expected usage pattern.
 
-Description
------------
+== Description
 Any lengthy description of the function goes here.
 
-Exceptions
-----------
+== Exceptions
 List of possible exceptions that might be thrown and when they will be thrown.
 
-See Also
---------
+== See Also
 Links to related functions.
 We might want to add some additional preprocessing to automatically create links here.
 
-Further Reading
----------------
+== Further Reading
 Links to other official & unofficial documentation
 ```
